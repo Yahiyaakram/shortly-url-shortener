@@ -208,14 +208,14 @@ If you find this project useful, feel free to star the repository!
  Application Screenshots
 
  Homepage
-![Shortly Homepage](screenshots/homepage.png)
+![Shortly Homepage](ScreenShots/homepage.png)
 
 Login Page
-![Login Page](screenshots/login.png)
+![Login Page](ScreenShots/login.png)
 
  Signup Page
-![Signup Page](screenshots/signup.png)
+![Signup Page](ScreenShots/signup.png)
 
 
  code
-![code](screenshots/code.png)
+![code](ScreenShots/code.png)
